@@ -1,4 +1,4 @@
-## Your Nextcloud. Your rules.
+## Your Nextcloud. Your data and Yours rules.
 
 Nexeno builds apps that give [Nextcloud](https://nextcloud.com) a polished interface, safe licence and storage clean-up and, soon, full project management, all on infrastructure your organisation controls, under rules your organisation sets.
 
