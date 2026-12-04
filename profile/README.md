@@ -2,10 +2,10 @@
 
 <a href="https://nexeno.io"><img src="https://nexeno.io/Logo-Nexeno-full.svg" alt="Nexeno" height="44"></a>
 
-<h3>Enterprise-grade apps for Nextcloud</h3>
+<h3>Your Nextcloud. Your data. Your rules.</h3>
 
-<p>Project management, licence governance and a professional interface,<br>
-on infrastructure your organisation controls, under rules your organisation sets.</p>
+<p>Enterprise-grade apps for Nextcloud: project management, licence governance<br>
+and a professional interface, on infrastructure your organisation controls.</p>
 
 <p>
   <a href="https://nexeno.io"><strong>Website</strong></a> &nbsp;·&nbsp;
