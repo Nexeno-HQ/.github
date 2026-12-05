@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://nexeno.io"><img src="https://nexeno.io/Logo-Nexeno-full.svg" alt="Nexeno" height="44"></a>
+<a href="https://nexeno.io"><img src="https://github.com/Nexeno-HQ/.github/raw/main/profile/assets/nexeno-logo.svg" alt="Nexeno" height="44"></a>
 
 <h3>Your Nextcloud. Your data. Your rules.</h3>
 
@@ -14,7 +14,8 @@ and a professional interface, on infrastructure your organisation controls.</p>
   <a href="https://nexeno.io/en#contact"><strong>Contact us</strong></a>
 </p>
 
-<sub>Made for enterprises, the public sector and education</sub>
+<sub>📍 Based in Freiburg, Germany &nbsp;·&nbsp; Made for enterprises, the public sector and education</sub><br>
+<sub><strong>English</strong> &nbsp;·&nbsp; <a href="https://github.com/Nexeno-HQ/.github/blob/main/profile/README.de.md">Deutsch</a></sub>
 
 </div>
 
@@ -28,7 +29,7 @@ and a professional interface, on infrastructure your organisation controls.</p>
 
 **Project management that lives inside Nextcloud.** Plan, track and deliver work next to your files, calendars and conversations, without moving project data to another cloud.
 
-<a href="https://nexeno.io/en/features"><img src="https://nexeno.io/kanban-board-2.jpg" alt="Nexeno Projects board view inside Nextcloud" width="100%"></a>
+<a href="https://nexeno.io/en/features"><img src="https://github.com/Nexeno-HQ/.github/raw/main/profile/assets/nexeno-projects-tour.gif" alt="Tour of Nexeno Projects: Kanban board, calendar, teams, task details and project overview" width="100%"></a>
 
 - **Boards, lists and timelines.** Drag-and-drop Kanban boards, quick list views, and timelines that show dependencies and deadlines before they become problems.
 - **Need-to-know access.** Every contributor sees exactly the projects they belong to, and nothing more.
@@ -43,7 +44,7 @@ and a professional interface, on infrastructure your organisation controls.</p>
 
 **A polished, consistent interface for Nextcloud and the apps your team uses every day.** Each person turns it on for themselves, and switching back is one click away.
 
-<a href="https://github.com/Nexeno-HQ/nexeno_theme"><img src="https://nexeno.io/assets/nexeno_theme/01-nexeno-theme-light-and-dark.png" alt="Nexeno Theme in light and dark mode on desktop, tablet and phone" width="100%"></a>
+<a href="https://github.com/Nexeno-HQ/nexeno_theme"><img src="https://github.com/Nexeno-HQ/.github/raw/main/profile/assets/nexeno-theme.png" alt="Nexeno Theme in light and dark mode on desktop, tablet and phone" width="100%"></a>
 
 - **Light, Dark or automatic**, in Nexeno blue, your organisation's colour or each user's own colour.
 - **Accessible.** Works with Nextcloud's high-contrast mode at a 7:1 text contrast ratio (WCAG AAA), and respects reduced motion and the OpenDyslexic font.
@@ -63,12 +64,25 @@ and a professional interface, on infrastructure your organisation controls.</p>
 
 Ideal for organisations with high turnover, such as universities, schools and public bodies.
 
+## Quality you can verify
+
+Facts about our published apps that you can check for yourself:
+
+| | Nexeno Theme | Nexeno FreeUp |
+| --- | :---: | :---: |
+| Listed on the official Nextcloud App Store | ✅ | ✅ |
+| Signed releases | ✅ | ✅ |
+| Supported Nextcloud versions | 32 – 35, 36 in pre-release | 31 – 35 |
+| Languages | 12 | 12 |
+| Public source code | [AGPL-3.0-or-later](https://github.com/Nexeno-HQ/nexeno_theme) | [AGPL-3.0-or-later](https://github.com/Nexeno-HQ/nexeno_freeup) |
+| Published security policy | [✅](https://github.com/Nexeno-HQ/nexeno_theme/security/policy) | [✅](https://github.com/Nexeno-HQ/nexeno_freeup/security/policy) |
+| Data handling | Loads nothing from outside services | Reads only what Nextcloud already knows; reports contain counts only |
+
 ## Why Nexeno
 
 - 🛡️ **Sovereign by design.** Nexeno runs inside your own Nextcloud, on your hardware or with a provider you choose. Your data stays where you decide, under a contract you can show an auditor.
 - ✅ **Made for organisations with obligations.** Approval steps, activity records and restrictive defaults for teams that answer to data protection officers, auditors and procurement rules.
-- 🔍 **Open and auditable.** Nexeno Theme and FreeUp are free software under [AGPL-3.0-or-later](https://www.gnu.org/licenses/agpl-3.0.html), so your security team can review every line.
-- 🌍 **Accessible and multilingual.** WCAG AAA contrast support in Nexeno Theme, and 12 languages, including formal and informal German.
+- 🧩 **Native to Nextcloud.** Works with the accounts, groups and files you already manage, so there is no new platform to roll out or approve.
 
 ## Quick start
 
